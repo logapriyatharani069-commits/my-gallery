@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #444;
+      color: #fff;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .caption {
+      padding: 10px;
+      text-align: center;
+      font-size: 1rem;
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Photo Gallery</h1>
+    <p>Simple grid layout with captions</p>
+  </header>
+
+  <section class="gallery">
+    <div class="gallery-item">
+      <img src="https://picsum.photos/id/1011/600/400" alt="River">
+      <div class="caption">Peaceful River</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/id/1015/600/400" alt="Mountains">
+      <div class="caption">Majestic Mountains</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/id/1025/600/400" alt="Dog">
+      <div class="caption">Friendly Companion</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/id/1035/600/400" alt="Forest">
+      <div class="caption">Green Forest</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/id/1045/600/400" alt="Beach">
+      <div class="caption">Sunny Beach</div>
+    </div>
+  </section>
+</body>
+</html>
